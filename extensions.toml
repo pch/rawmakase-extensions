@@ -1,0 +1,11 @@
+# RAWmakase unofficial (community) extensions directory.
+#
+# Open a pull request adding an [[extension]] entry below to list your
+# extension in RAWmakase's Browse view. Entries listed here are unofficial
+# and shown as "Not reviewed" in the app.
+schema = 1
+
+[[extension]]
+id = "pro.stanczak.web-gallery"
+repository = "https://github.com/boredmarcin/rawmakase-gallery"
+summary = "Client photo galleries straight from a RAWmakase export: cover, masonry grid, lightbox and favorites."

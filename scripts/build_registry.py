@@ -30,6 +30,7 @@ CONTRIBUTION_TABLES = (
     "command",
     "control-adapter",
     "export-destination",
+    "filter",
     "mask-generator",
     "panel",
     "retouch-generator",
